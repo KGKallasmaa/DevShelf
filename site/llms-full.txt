@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 631 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 632 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1122,6 +1122,15 @@
 - **URL**: https://wxy133.github.io/mega-working
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/megaworking.html
 - **Description**: Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.
+
+### Agent Desk
+- **Category**: Compliance
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT (code), CC BY 4.0 (rules data)
+- **Language**: JavaScript / Node.js 20+
+- **URL**: https://yellowstake.com/tools/agent-desk
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-desk.html
+- **Description**: Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
