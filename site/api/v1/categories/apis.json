@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "updatedAt": "2026-12-14T10:39:48.309Z",
+  "version": "1.1.6",
+  "updatedAt": "2026-12-20T02:33:03.380Z",
   "slug": "apis",
   "name": "Free Public APIs",
   "count": 138,
@@ -20,11 +20,11 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-13T11:23:39.093Z",
-        "latencyMs": 390,
-        "consecutiveFailures": 1
+        "checkedAt": "2026-12-20T02:32:24.863Z",
+        "latencyMs": 405,
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.093Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.863Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -35,7 +35,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open-Meteo",
@@ -57,12 +57,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:38.822Z",
-        "latencyMs": 97,
+        "checkedAt": "2026-12-20T02:32:24.644Z",
+        "latencyMs": 96,
         "redirectUrl": "https://open-meteo.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:38.822Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.644Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -73,7 +73,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "GroqCloud Free Tier",
@@ -94,12 +94,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.049Z",
-        "latencyMs": 241,
+        "checkedAt": "2026-12-20T02:32:24.772Z",
+        "latencyMs": 181,
         "redirectUrl": "https://console.groq.com/home",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.049Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.772Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -110,7 +110,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "JSONPlaceholder",
@@ -131,12 +131,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:38.845Z",
-        "latencyMs": 36,
+        "checkedAt": "2026-12-20T02:32:24.684Z",
+        "latencyMs": 39,
         "redirectUrl": "https://jsonplaceholder.typicode.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:38.845Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.684Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -147,7 +147,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Hugging Face Serverless Inference",
@@ -168,12 +168,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.077Z",
-        "latencyMs": 254,
+        "checkedAt": "2026-12-20T02:32:24.948Z",
+        "latencyMs": 264,
         "redirectUrl": "https://huggingface.co/docs/inference-providers/index",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.077Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.948Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -184,7 +184,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "ipapi.co",
@@ -206,12 +206,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:38.901Z",
-        "latencyMs": 56,
+        "checkedAt": "2026-12-20T02:32:24.782Z",
+        "latencyMs": 68,
         "redirectUrl": "https://ipapi.co/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:38.901Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.782Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -222,7 +222,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "CoinGecko Free API",
@@ -243,12 +243,11 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:39.125Z",
-        "latencyMs": 224,
-        "redirectUrl": "https://www.coingecko.com/en/api",
+        "checkedAt": "2026-12-20T02:32:24.811Z",
+        "latencyMs": 88,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.125Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.811Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -259,7 +258,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Rest Countries",
@@ -281,12 +280,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.161Z",
-        "latencyMs": 170,
+        "checkedAt": "2026-12-20T02:32:24.921Z",
+        "latencyMs": 148,
         "redirectUrl": "https://restcountries.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.161Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.921Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -297,7 +296,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "PokeAPI",
@@ -319,12 +318,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.096Z",
-        "latencyMs": 69,
+        "checkedAt": "2026-12-20T02:32:24.867Z",
+        "latencyMs": 85,
         "redirectUrl": "https://pokeapi.co/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.096Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.867Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -335,7 +334,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Library",
@@ -356,12 +355,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.307Z",
-        "latencyMs": 258,
+        "checkedAt": "2026-12-20T02:32:25.021Z",
+        "latencyMs": 210,
         "redirectUrl": "https://openlibrary.org/verify_human?next=/developers/api",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.307Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.021Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -372,7 +371,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "ReqRes",
@@ -393,12 +392,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.408Z",
-        "latencyMs": 331,
+        "checkedAt": "2026-12-20T02:32:25.197Z",
+        "latencyMs": 333,
         "redirectUrl": "https://reqres.in/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.408Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.197Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -409,7 +408,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "ipify",
@@ -430,12 +429,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.141Z",
-        "latencyMs": 46,
+        "checkedAt": "2026-12-20T02:32:24.919Z",
+        "latencyMs": 51,
         "redirectUrl": "https://www.ipify.org/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.141Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.919Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -446,7 +445,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "DummyJSON",
@@ -467,12 +466,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.152Z",
-        "latencyMs": 55,
+        "checkedAt": "2026-12-20T02:32:24.940Z",
+        "latencyMs": 68,
         "redirectUrl": "https://dummyjson.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.152Z",
+      "lastCheckedAt": "2026-12-20T02:32:24.940Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -483,7 +482,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Nominatim OpenStreetMap",
@@ -505,12 +504,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.183Z",
-        "latencyMs": 58,
+        "checkedAt": "2026-12-20T02:32:25.137Z",
+        "latencyMs": 218,
         "redirectUrl": "https://nominatim.openstreetmap.org/ui/search.html",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.183Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.137Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -521,7 +520,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "ExchangeRate-API",
@@ -542,12 +541,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.190Z",
-        "latencyMs": 49,
+        "checkedAt": "2026-12-20T02:32:25.002Z",
+        "latencyMs": 81,
         "redirectUrl": "https://www.exchangerate-api.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.190Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.002Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -558,7 +557,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Cat Facts",
@@ -579,12 +578,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.293Z",
-        "latencyMs": 141,
+        "checkedAt": "2026-12-20T02:32:25.109Z",
+        "latencyMs": 169,
         "redirectUrl": "https://catfact.ninja/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.293Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.109Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -595,7 +594,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Dog API",
@@ -616,11 +615,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.407Z",
-        "latencyMs": 245,
+        "checkedAt": "2026-12-20T02:32:25.213Z",
+        "latencyMs": 265,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.407Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.213Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -631,7 +630,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Frankfurter",
@@ -652,12 +651,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.607Z",
-        "latencyMs": 424,
+        "checkedAt": "2026-12-20T02:32:25.102Z",
+        "latencyMs": 107,
         "redirectUrl": "https://api.frankfurter.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.607Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.102Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -668,7 +667,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "NASA Open APIs",
@@ -689,12 +688,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.216Z",
-        "latencyMs": 26,
+        "checkedAt": "2026-12-20T02:32:25.036Z",
+        "latencyMs": 33,
         "redirectUrl": "https://api.nasa.gov/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.216Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.036Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -705,7 +704,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Food Facts",
@@ -726,12 +725,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.564Z",
-        "latencyMs": 1348,
+        "checkedAt": "2026-12-20T02:32:26.172Z",
+        "latencyMs": 1151,
         "redirectUrl": "https://world.openfoodfacts.org/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.564Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.172Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -742,7 +741,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Brewery DB",
@@ -763,12 +762,12 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:39.405Z",
-        "latencyMs": 112,
+        "checkedAt": "2026-12-20T02:32:25.178Z",
+        "latencyMs": 142,
         "redirectUrl": "https://www.openbrewerydb.org/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.405Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.178Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -779,7 +778,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Rick and Morty API",
@@ -800,12 +799,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.462Z",
-        "latencyMs": 159,
+        "checkedAt": "2026-12-20T02:32:25.205Z",
+        "latencyMs": 103,
         "redirectUrl": "https://rickandmortyapi.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.462Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.205Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -816,7 +815,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Gutendex",
@@ -837,12 +836,12 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:39.460Z",
-        "latencyMs": 153,
+        "checkedAt": "2026-12-20T02:32:25.215Z",
+        "latencyMs": 106,
         "redirectUrl": "https://gutendex.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.460Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.215Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -853,7 +852,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "7Timer!",
@@ -874,12 +873,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.920Z",
-        "latencyMs": 580,
+        "checkedAt": "2026-12-20T02:32:25.655Z",
+        "latencyMs": 518,
         "redirectUrl": "http://www.7timer.info/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.920Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.655Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -890,7 +889,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "IP-API",
@@ -911,12 +910,12 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-13T11:23:39.586Z",
-        "latencyMs": 181,
+        "checkedAt": "2026-12-20T02:32:25.323Z",
+        "latencyMs": 171,
         "redirectUrl": "https://ip-api.com/",
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.586Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.323Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -927,7 +926,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Dictionary API",
@@ -948,12 +947,12 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:39.639Z",
-        "latencyMs": 232,
+        "checkedAt": "2026-12-20T02:32:25.362Z",
+        "latencyMs": 184,
         "redirectUrl": "https://api.dictionaryapi.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.639Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.362Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -964,7 +963,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "RoboHash",
@@ -982,15 +981,15 @@
       "type": "api",
       "section": "Free & Public APIs",
       "linkHealth": {
-        "status": "degraded",
-        "ok": false,
-        "httpStatus": 502,
-        "checkedAt": "2026-12-13T11:23:43.255Z",
-        "latencyMs": 89,
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-12-20T02:32:25.396Z",
+        "latencyMs": 199,
         "redirectUrl": "https://robohash.org/",
-        "consecutiveFailures": 1
+        "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.255Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.396Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1001,7 +1000,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "DiceBear",
@@ -1022,12 +1021,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.709Z",
-        "latencyMs": 249,
+        "checkedAt": "2026-12-20T02:32:25.373Z",
+        "latencyMs": 168,
         "redirectUrl": "https://www.dicebear.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.709Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.373Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1038,7 +1037,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Universities List API",
@@ -1059,11 +1058,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.811Z",
-        "latencyMs": 349,
+        "checkedAt": "2026-12-20T02:32:25.526Z",
+        "latencyMs": 313,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.811Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.526Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1074,7 +1073,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Zippopotam.us",
@@ -1095,12 +1094,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.816Z",
-        "latencyMs": 230,
+        "checkedAt": "2026-12-20T02:32:25.449Z",
+        "latencyMs": 234,
         "redirectUrl": "https://www.zippopotam.us/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.816Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.449Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1111,7 +1110,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Chuck Norris Jokes API",
@@ -1132,12 +1131,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.329Z",
-        "latencyMs": 721,
+        "checkedAt": "2026-12-20T02:32:25.656Z",
+        "latencyMs": 333,
         "redirectUrl": "https://api.chucknorris.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.329Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.656Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1148,7 +1147,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Bored API",
@@ -1169,12 +1168,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:39.918Z",
-        "latencyMs": 279,
+        "checkedAt": "2026-12-20T02:32:25.599Z",
+        "latencyMs": 237,
         "redirectUrl": "https://bored-api.appbrewery.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:39.918Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.599Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1185,7 +1184,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Agify.io",
@@ -1206,12 +1205,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.610Z",
-        "latencyMs": 901,
+        "checkedAt": "2026-12-20T02:32:26.227Z",
+        "latencyMs": 854,
         "redirectUrl": "https://agify.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.610Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.227Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1222,7 +1221,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Genderize.io",
@@ -1243,12 +1242,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.657Z",
-        "latencyMs": 845,
+        "checkedAt": "2026-12-20T02:32:26.214Z",
+        "latencyMs": 818,
         "redirectUrl": "https://genderize.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.657Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.214Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1259,7 +1258,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Nationalize.io",
@@ -1280,12 +1279,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.008Z",
-        "latencyMs": 1192,
+        "checkedAt": "2026-12-20T02:32:26.617Z",
+        "latencyMs": 1168,
         "redirectUrl": "https://nationalize.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.008Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.617Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1296,7 +1295,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "RandomUser.me",
@@ -1317,12 +1316,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.297Z",
-        "latencyMs": 379,
+        "checkedAt": "2026-12-20T02:32:25.909Z",
+        "latencyMs": 383,
         "redirectUrl": "https://randomuser.me/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.297Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.909Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1333,7 +1332,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Httpbin.org",
@@ -1354,12 +1353,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.351Z",
-        "latencyMs": 431,
+        "checkedAt": "2026-12-20T02:32:25.992Z",
+        "latencyMs": 393,
         "redirectUrl": "https://httpbin.org/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.351Z",
+      "lastCheckedAt": "2026-12-20T02:32:25.992Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1370,7 +1369,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "RequestBin",
@@ -1391,12 +1390,12 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": 503,
-        "checkedAt": "2026-12-13T11:23:44.319Z",
-        "latencyMs": 84,
+        "checkedAt": "2026-12-20T02:32:29.565Z",
+        "latencyMs": 225,
         "redirectUrl": "https://pipedream.com/requestbin",
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.319Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.565Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1407,7 +1406,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Postman Echo",
@@ -1428,12 +1427,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.733Z",
-        "latencyMs": 403,
+        "checkedAt": "2026-12-20T02:32:26.234Z",
+        "latencyMs": 578,
         "redirectUrl": "https://www.postman.com/postman/workspace/published-postman-templates/documentation/631643-f695cab7-6878-eb55-7943-ad88e1ccfd65?ctx=documentation",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.733Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.234Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1444,7 +1443,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "JSONBin.io",
@@ -1466,12 +1465,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-13T11:23:40.957Z",
-        "latencyMs": 606,
+        "checkedAt": "2026-12-20T02:32:26.533Z",
+        "latencyMs": 624,
         "redirectUrl": "https://jsonbin.io/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.957Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.533Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -1482,7 +1481,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Mocky.io",
@@ -1504,11 +1503,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "DNS_OR_NETWORK",
-        "checkedAt": "2026-12-13T11:23:44.847Z",
-        "latencyMs": 326,
-        "consecutiveFailures": 3
+        "checkedAt": "2026-12-20T02:32:30.453Z",
+        "latencyMs": 330,
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.847Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.453Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1519,7 +1518,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Beeceptor",
@@ -1540,12 +1539,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.736Z",
-        "latencyMs": 126,
+        "checkedAt": "2026-12-20T02:32:26.295Z",
+        "latencyMs": 123,
         "redirectUrl": "https://beeceptor.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.736Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.295Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1556,7 +1555,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Binlist",
@@ -1577,12 +1576,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:40.802Z",
-        "latencyMs": 145,
+        "checkedAt": "2026-12-20T02:32:26.318Z",
+        "latencyMs": 104,
         "redirectUrl": "https://binlist.net/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:40.802Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.318Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1593,7 +1592,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Hacker News Firebase API",
@@ -1614,11 +1613,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.122Z",
-        "latencyMs": 388,
+        "checkedAt": "2026-12-20T02:32:26.555Z",
+        "latencyMs": 328,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.122Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.555Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1629,7 +1628,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Dev.to API",
@@ -1650,11 +1649,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.288Z",
-        "latencyMs": 552,
+        "checkedAt": "2026-12-20T02:32:26.655Z",
+        "latencyMs": 420,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.288Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.655Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -1665,7 +1664,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Reddit JSON API",
@@ -1686,11 +1685,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.170Z",
-        "latencyMs": 367,
+        "checkedAt": "2026-12-20T02:32:26.641Z",
+        "latencyMs": 345,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.170Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.641Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1701,7 +1700,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Wikipedia REST API",
@@ -1720,14 +1719,14 @@
       "type": "api",
       "section": "Free & Public APIs",
       "linkHealth": {
-        "status": "down",
-        "ok": false,
-        "httpStatus": 404,
-        "checkedAt": "2026-12-13T11:23:41.097Z",
-        "latencyMs": 140,
-        "consecutiveFailures": 3
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 429,
+        "checkedAt": "2026-12-20T02:32:26.385Z",
+        "latencyMs": 67,
+        "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.097Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.385Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1738,7 +1737,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Wikidata SPARQL API",
@@ -1758,13 +1757,13 @@
       "linkHealth": {
         "status": "bot_challenge",
         "ok": true,
-        "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:41.079Z",
-        "latencyMs": 71,
+        "httpStatus": 429,
+        "checkedAt": "2026-12-20T02:32:26.452Z",
+        "latencyMs": 67,
         "redirectUrl": "https://query.wikidata.org/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.079Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.452Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1775,7 +1774,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Archive.org API",
@@ -1796,11 +1795,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.165Z",
-        "latencyMs": 86,
+        "checkedAt": "2026-12-20T02:32:26.548Z",
+        "latencyMs": 96,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.165Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.548Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1811,7 +1810,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Geocode.xyz",
@@ -1832,11 +1831,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.496Z",
-        "latencyMs": 398,
+        "checkedAt": "2026-12-20T02:32:27.018Z",
+        "latencyMs": 485,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.496Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.018Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1847,7 +1846,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Sunrise-Sunset.org API",
@@ -1868,11 +1867,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.491Z",
-        "latencyMs": 369,
+        "checkedAt": "2026-12-20T02:32:27.582Z",
+        "latencyMs": 1034,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.491Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.582Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1883,7 +1882,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "USGS Earthquake API",
@@ -1905,11 +1904,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "DNS_OR_NETWORK",
-        "checkedAt": "2026-12-13T11:23:44.788Z",
-        "latencyMs": 12,
-        "consecutiveFailures": 3
+        "checkedAt": "2026-12-20T02:32:29.798Z",
+        "latencyMs": 11,
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.788Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.798Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1920,7 +1919,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "OpenSky Network API",
@@ -1942,11 +1941,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": 404,
-        "checkedAt": "2026-12-13T11:23:41.707Z",
-        "latencyMs": 537,
-        "consecutiveFailures": 3
+        "checkedAt": "2026-12-20T02:32:27.097Z",
+        "latencyMs": 480,
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.707Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.097Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1957,7 +1956,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "TVMaze API",
@@ -1978,11 +1977,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.826Z",
-        "latencyMs": 538,
+        "checkedAt": "2026-12-20T02:32:27.161Z",
+        "latencyMs": 520,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.826Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.161Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1993,7 +1992,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "The Movie Database (TMDB) API",
@@ -2015,11 +2014,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-13T11:23:41.573Z",
-        "latencyMs": 82,
-        "consecutiveFailures": 3
+        "checkedAt": "2026-12-20T02:32:26.735Z",
+        "latencyMs": 80,
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.573Z",
+      "lastCheckedAt": "2026-12-20T02:32:26.735Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2030,7 +2029,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "AniList GraphQL API",
@@ -2051,11 +2050,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.785Z",
-        "latencyMs": 288,
+        "checkedAt": "2026-12-20T02:32:27.031Z",
+        "latencyMs": 295,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.785Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.031Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2066,7 +2065,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Jikan API",
@@ -2087,12 +2086,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:41.777Z",
-        "latencyMs": 202,
+        "checkedAt": "2026-12-20T02:32:27.261Z",
+        "latencyMs": 243,
         "redirectUrl": "https://jikan.moe/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:41.777Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.261Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2103,7 +2102,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Trivia DB",
@@ -2124,11 +2123,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.051Z",
-        "latencyMs": 344,
+        "checkedAt": "2026-12-20T02:32:27.268Z",
+        "latencyMs": 237,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.051Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.268Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2139,7 +2138,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "xkcd JSON API",
@@ -2160,11 +2159,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.048Z",
-        "latencyMs": 271,
+        "checkedAt": "2026-12-20T02:32:27.164Z",
+        "latencyMs": 67,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.048Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.164Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2175,7 +2174,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "PoetryDB",
@@ -2196,12 +2195,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.282Z",
-        "latencyMs": 497,
+        "checkedAt": "2026-12-20T02:32:27.869Z",
+        "latencyMs": 707,
         "redirectUrl": "https://poetrydb.org/index.html",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.282Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.869Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2212,7 +2211,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Quotable API",
@@ -2233,11 +2232,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.179Z",
-        "latencyMs": 352,
+        "checkedAt": "2026-12-20T02:32:27.502Z",
+        "latencyMs": 337,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.179Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.502Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2248,7 +2247,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Advice Slip API",
@@ -2269,12 +2268,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.596Z",
-        "latencyMs": 548,
+        "checkedAt": "2026-12-20T02:32:27.777Z",
+        "latencyMs": 516,
         "redirectUrl": "https://api.adviceslip.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.596Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.777Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2285,7 +2284,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Cataas (Cat as a service)",
@@ -2306,12 +2305,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.654Z",
-        "latencyMs": 3603,
+        "checkedAt": "2026-12-20T02:32:27.914Z",
+        "latencyMs": 646,
         "redirectUrl": "https://cataas.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.654Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.914Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2322,7 +2321,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "RandomFox API",
@@ -2343,12 +2342,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.486Z",
-        "latencyMs": 307,
+        "checkedAt": "2026-12-20T02:32:27.815Z",
+        "latencyMs": 313,
         "redirectUrl": "https://randomfox.ca/floof/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.486Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.815Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2359,7 +2358,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Shibe.Online",
@@ -2381,12 +2380,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.371Z",
-        "latencyMs": 89,
+        "checkedAt": "2026-12-20T02:32:27.664Z",
+        "latencyMs": 82,
         "redirectUrl": "https://shibe.online/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.371Z",
+      "lastCheckedAt": "2026-12-20T02:32:27.664Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2397,7 +2396,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "FishWatch API",
@@ -2418,12 +2417,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.705Z",
-        "latencyMs": 334,
+        "checkedAt": "2026-12-20T02:32:28.201Z",
+        "latencyMs": 536,
         "redirectUrl": "https://www.fisheries.noaa.gov/topic/sustainable-seafood",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.705Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.201Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2434,7 +2433,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "SpaceX REST API",
@@ -2455,11 +2454,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:42.813Z",
-        "latencyMs": 326,
+        "checkedAt": "2026-12-20T02:32:28.114Z",
+        "latencyMs": 337,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:42.813Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.114Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2470,7 +2469,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Launch Library 2",
@@ -2491,11 +2490,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.033Z",
-        "latencyMs": 437,
+        "checkedAt": "2026-12-20T02:32:28.228Z",
+        "latencyMs": 412,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.033Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.228Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2506,7 +2505,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Solar System OpenData API",
@@ -2527,12 +2526,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.082Z",
-        "latencyMs": 1376,
+        "checkedAt": "2026-12-20T02:32:29.277Z",
+        "latencyMs": 1408,
         "redirectUrl": "https://api.le-systeme-solaire.net/en/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.082Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.277Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2543,7 +2542,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "QR Code Generator API",
@@ -2564,12 +2563,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.128Z",
-        "latencyMs": 1315,
+        "checkedAt": "2026-12-20T02:32:29.054Z",
+        "latencyMs": 1140,
         "redirectUrl": "https://goqr.me/api/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.128Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.054Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2580,7 +2579,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "URLhaus Malware API",
@@ -2601,11 +2600,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.212Z",
-        "latencyMs": 179,
+        "checkedAt": "2026-12-20T02:32:28.295Z",
+        "latencyMs": 181,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.212Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.295Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2616,7 +2615,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Have I Been Pwned Pwned Passwords",
@@ -2637,12 +2636,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.268Z",
-        "latencyMs": 56,
+        "checkedAt": "2026-12-20T02:32:28.277Z",
+        "latencyMs": 76,
         "redirectUrl": "https://haveibeenpwned.com/API/v3",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.268Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.277Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2653,7 +2652,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Coinpaprika API",
@@ -2674,12 +2673,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.401Z",
-        "latencyMs": 145,
+        "checkedAt": "2026-12-20T02:32:28.361Z",
+        "latencyMs": 132,
         "redirectUrl": "https://docs.coinpaprika.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.401Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.361Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2690,7 +2689,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "CryptoCompare API",
@@ -2712,12 +2711,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": 401,
-        "checkedAt": "2026-12-13T11:23:43.302Z",
+        "checkedAt": "2026-12-20T02:32:28.310Z",
         "latencyMs": 33,
         "redirectUrl": "https://min-api.cryptocompare.com/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.302Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.310Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2728,7 +2727,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open-Meteo Air Quality",
@@ -2749,11 +2748,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.375Z",
-        "latencyMs": 73,
+        "checkedAt": "2026-12-20T02:32:28.365Z",
+        "latencyMs": 70,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.375Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.365Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2764,7 +2763,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Library Covers API",
@@ -2785,12 +2784,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.570Z",
-        "latencyMs": 194,
+        "checkedAt": "2026-12-20T02:32:28.408Z",
+        "latencyMs": 98,
         "redirectUrl": "https://openlibrary.org/verify_human?next=/dev/docs/api/covers",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.570Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.408Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2801,7 +2800,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Meme Generator API",
@@ -2822,11 +2821,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.444Z",
-        "latencyMs": 43,
+        "checkedAt": "2026-12-20T02:32:28.402Z",
+        "latencyMs": 41,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.444Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.402Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2837,7 +2836,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "JokeAPI",
@@ -2858,12 +2857,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.284Z",
-        "latencyMs": 840,
+        "checkedAt": "2026-12-20T02:32:29.166Z",
+        "latencyMs": 801,
         "redirectUrl": "https://jokeapi.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.284Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.166Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2874,7 +2873,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Deck of Cards API",
@@ -2895,12 +2894,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:43.725Z",
-        "latencyMs": 155,
+        "checkedAt": "2026-12-20T02:32:28.591Z",
+        "latencyMs": 188,
         "redirectUrl": "https://deckofcardsapi.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.725Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.591Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2911,7 +2910,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Open Source Licenses API",
@@ -2932,11 +2931,11 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:43.775Z",
-        "latencyMs": 50,
+        "checkedAt": "2026-12-20T02:32:28.462Z",
+        "latencyMs": 54,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:43.775Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.462Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2947,7 +2946,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "REST Countries v3",
@@ -2968,12 +2967,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.427Z",
-        "latencyMs": 652,
+        "checkedAt": "2026-12-20T02:32:29.201Z",
+        "latencyMs": 739,
         "redirectUrl": "https://gitlab.com/restcountries/restcountries",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.427Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.201Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2984,7 +2983,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Carbon Interface API",
@@ -3005,12 +3004,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.445Z",
-        "latencyMs": 363,
+        "checkedAt": "2026-12-20T02:32:28.960Z",
+        "latencyMs": 369,
         "redirectUrl": "https://www.carboninterface.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.445Z",
+      "lastCheckedAt": "2026-12-20T02:32:28.960Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -3021,7 +3020,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Genderize API",
@@ -3043,12 +3042,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": 422,
-        "checkedAt": "2026-12-13T11:23:44.638Z",
-        "latencyMs": 510,
+        "checkedAt": "2026-12-20T02:32:29.474Z",
+        "latencyMs": 514,
         "redirectUrl": "https://api.genderize.io/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.638Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.474Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3059,7 +3058,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Agify API",
@@ -3081,12 +3080,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": 422,
-        "checkedAt": "2026-12-13T11:23:44.955Z",
-        "latencyMs": 671,
+        "checkedAt": "2026-12-20T02:32:29.729Z",
+        "latencyMs": 675,
         "redirectUrl": "https://api.agify.io/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.955Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.729Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3097,7 +3096,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Nationalize API",
@@ -3119,12 +3118,12 @@
         "status": "down",
         "ok": false,
         "httpStatus": 422,
-        "checkedAt": "2026-12-13T11:23:44.830Z",
-        "latencyMs": 511,
+        "checkedAt": "2026-12-20T02:32:29.641Z",
+        "latencyMs": 475,
         "redirectUrl": "https://api.nationalize.io/",
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.830Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.641Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3135,7 +3134,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Public APIs Index",
@@ -3157,11 +3156,11 @@
         "status": "down",
         "ok": false,
         "httpStatus": "DNS_OR_NETWORK",
-        "checkedAt": "2026-12-13T11:23:47.697Z",
+        "checkedAt": "2026-12-20T02:32:32.523Z",
         "latencyMs": 2,
-        "consecutiveFailures": 3
+        "consecutiveFailures": 4
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.697Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.523Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3172,7 +3171,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "ipinfo.io Lite",
@@ -3193,11 +3192,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.709Z",
-        "latencyMs": 264,
+        "checkedAt": "2026-12-20T02:32:29.568Z",
+        "latencyMs": 291,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.709Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.568Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -3208,7 +3207,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Big Data Cloud Free IP",
@@ -3229,11 +3228,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.803Z",
-        "latencyMs": 165,
+        "checkedAt": "2026-12-20T02:32:29.677Z",
+        "latencyMs": 203,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.803Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.677Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3244,7 +3243,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Free Dictionary",
@@ -3265,12 +3264,12 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:44.787Z",
-        "latencyMs": 78,
+        "checkedAt": "2026-12-20T02:32:29.608Z",
+        "latencyMs": 43,
         "redirectUrl": "https://dictionaryapi.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.787Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.608Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3281,7 +3280,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Bored API Mirror",
@@ -3302,12 +3301,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.073Z",
-        "latencyMs": 285,
+        "checkedAt": "2026-12-20T02:32:29.765Z",
+        "latencyMs": 197,
         "redirectUrl": "https://www.boredapi.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.073Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.765Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3318,7 +3317,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Corporate Bullshit Generator",
@@ -3339,12 +3338,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.941Z",
-        "latencyMs": 153,
+        "checkedAt": "2026-12-20T02:32:29.754Z",
+        "latencyMs": 146,
         "redirectUrl": "https://corporatebs-generator.sameerkumar.website/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.941Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.754Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3355,7 +3354,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Evil Insult Generator",
@@ -3376,11 +3375,11 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:44.904Z",
-        "latencyMs": 101,
+        "checkedAt": "2026-12-20T02:32:29.733Z",
+        "latencyMs": 92,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.904Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.733Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3391,7 +3390,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Geek Jokes API",
@@ -3412,11 +3411,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.991Z",
-        "latencyMs": 161,
+        "checkedAt": "2026-12-20T02:32:29.824Z",
+        "latencyMs": 146,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.991Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.824Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3427,7 +3426,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Kanye Rest",
@@ -3448,12 +3447,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:44.990Z",
-        "latencyMs": 142,
+        "checkedAt": "2026-12-20T02:32:29.850Z",
+        "latencyMs": 121,
         "redirectUrl": "https://kanye.rest/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:44.990Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.850Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3464,7 +3463,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Tronald Dump API",
@@ -3485,12 +3484,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.942Z",
-        "latencyMs": 1037,
+        "checkedAt": "2026-12-20T02:32:30.928Z",
+        "latencyMs": 1195,
         "redirectUrl": "https://www.tronalddump.io/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.942Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.928Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3501,7 +3500,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "FoxPics",
@@ -3522,12 +3521,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.016Z",
-        "latencyMs": 74,
+        "checkedAt": "2026-12-20T02:32:29.826Z",
+        "latencyMs": 72,
         "redirectUrl": "https://randomfox.ca/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.016Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.826Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3538,7 +3537,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Court Rules",
@@ -3555,11 +3554,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.183Z",
-        "latencyMs": 227,
+        "checkedAt": "2026-12-20T02:32:29.879Z",
+        "latencyMs": 114,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.183Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.879Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -3570,7 +3569,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Arcmira: YouTube Transcript Search",
@@ -3587,11 +3586,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.395Z",
-        "latencyMs": 405,
+        "checkedAt": "2026-12-20T02:32:30.082Z",
+        "latencyMs": 284,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.395Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.082Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -3602,7 +3601,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Caption-Pack API",
@@ -3623,11 +3622,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.206Z",
-        "latencyMs": 214,
+        "checkedAt": "2026-12-20T02:32:29.963Z",
+        "latencyMs": 139,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.206Z",
+      "lastCheckedAt": "2026-12-20T02:32:29.963Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3638,7 +3637,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Invokely",
@@ -3655,11 +3654,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.824Z",
-        "latencyMs": 808,
+        "checkedAt": "2026-12-20T02:32:30.606Z",
+        "latencyMs": 780,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.824Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.606Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -3670,7 +3669,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "CurlShot",
@@ -3687,11 +3686,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.892Z",
-        "latencyMs": 819,
+        "checkedAt": "2026-12-20T02:32:30.626Z",
+        "latencyMs": 776,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.892Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.626Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -3702,7 +3701,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "CareJobs.Now Open Healthcare Jobs and Pay Data",
@@ -3719,11 +3718,11 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 429,
-        "checkedAt": "2026-12-13T11:23:45.306Z",
-        "latencyMs": 122,
+        "checkedAt": "2026-12-20T02:32:30.122Z",
+        "latencyMs": 242,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.306Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.122Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3734,7 +3733,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "QuelLLM",
@@ -3752,12 +3751,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.832Z",
-        "latencyMs": 626,
+        "checkedAt": "2026-12-20T02:32:31.031Z",
+        "latencyMs": 1068,
         "redirectUrl": "https://quelllm.fr/api/index.html",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.832Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.031Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3768,7 +3767,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "unicum.gg",
@@ -3786,11 +3785,11 @@
         "status": "bot_challenge",
         "ok": true,
         "httpStatus": 403,
-        "checkedAt": "2026-12-13T11:23:45.505Z",
-        "latencyMs": 199,
+        "checkedAt": "2026-12-20T02:32:30.121Z",
+        "latencyMs": 38,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.505Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.121Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3801,7 +3800,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "AgentSandboxes",
@@ -3818,11 +3817,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.061Z",
-        "latencyMs": 666,
+        "checkedAt": "2026-12-20T02:32:30.391Z",
+        "latencyMs": 270,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.061Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.391Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3833,7 +3832,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Agent Wallet Index",
@@ -3850,11 +3849,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.822Z",
-        "latencyMs": 316,
+        "checkedAt": "2026-12-20T02:32:30.304Z",
+        "latencyMs": 182,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.822Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.304Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3865,7 +3864,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "CreditUnions",
@@ -3882,11 +3881,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:45.915Z",
-        "latencyMs": 261,
+        "checkedAt": "2026-12-20T02:32:30.491Z",
+        "latencyMs": 186,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:45.915Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.491Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3897,7 +3896,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Bucketlist.nl Dream of the Day",
@@ -3914,11 +3913,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.396Z",
-        "latencyMs": 574,
+        "checkedAt": "2026-12-20T02:32:30.944Z",
+        "latencyMs": 553,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.396Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.944Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3929,7 +3928,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Datacircle",
@@ -3950,12 +3949,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.147Z",
-        "latencyMs": 323,
+        "checkedAt": "2026-12-20T02:32:30.779Z",
+        "latencyMs": 326,
         "redirectUrl": "https://datacircle.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.147Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.779Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -3966,7 +3965,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "链小知区块链 (Lianxiaozhi)",
@@ -3983,11 +3982,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.119Z",
-        "latencyMs": 287,
+        "checkedAt": "2026-12-20T02:32:30.724Z",
+        "latencyMs": 233,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.119Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.724Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -3998,7 +3997,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "BeliefState Company Coverage API",
@@ -4015,12 +4014,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:49.336Z",
-        "latencyMs": 3444,
+        "checkedAt": "2026-12-20T02:32:32.946Z",
+        "latencyMs": 2340,
         "redirectUrl": "https://beliefstate.ai/about",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:49.336Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.946Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4031,7 +4030,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Cloudbrowser REST API",
@@ -4048,11 +4047,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.080Z",
-        "latencyMs": 165,
+        "checkedAt": "2026-12-20T02:32:30.830Z",
+        "latencyMs": 203,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.080Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.830Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -4063,7 +4062,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Anansi Haven (hosted remote MCP server)",
@@ -4080,12 +4079,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.040Z",
-        "latencyMs": 98,
+        "checkedAt": "2026-12-20T02:32:30.836Z",
+        "latencyMs": 111,
         "redirectUrl": "https://anansi-haven.anansidata.workers.dev/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.040Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.836Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4096,7 +4095,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "MacroDial Public Knowledge API",
@@ -4113,11 +4112,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.257Z",
-        "latencyMs": 217,
+        "checkedAt": "2026-12-20T02:32:31.007Z",
+        "latencyMs": 228,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.257Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.007Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -4128,7 +4127,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "FairValid Customer API and MCP Integration",
@@ -4153,11 +4152,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.746Z",
-        "latencyMs": 683,
+        "checkedAt": "2026-12-20T02:32:31.451Z",
+        "latencyMs": 621,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.746Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.451Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -4185,11 +4184,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.284Z",
-        "latencyMs": 204,
+        "checkedAt": "2026-12-20T02:32:30.996Z",
+        "latencyMs": 160,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.284Z",
+      "lastCheckedAt": "2026-12-20T02:32:30.996Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4200,7 +4199,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Melega Space Public Read API",
@@ -4222,12 +4221,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:48.281Z",
-        "latencyMs": 2161,
+        "checkedAt": "2026-12-20T02:32:32.868Z",
+        "latencyMs": 1940,
         "redirectUrl": "https://www.melega.space/developers",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:48.281Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.868Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4238,7 +4237,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "IQInsight MCP",
@@ -4255,11 +4254,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:47.282Z",
-        "latencyMs": 1135,
+        "checkedAt": "2026-12-20T02:32:32.214Z",
+        "latencyMs": 1270,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.282Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.214Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4270,7 +4269,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Pool Care Calculators MCP",
@@ -4287,11 +4286,11 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": 405,
-        "checkedAt": "2026-12-13T11:23:46.545Z",
-        "latencyMs": 288,
-        "consecutiveFailures": 1
+        "checkedAt": "2026-12-20T02:32:31.262Z",
+        "latencyMs": 266,
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.545Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.262Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4302,7 +4301,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "WordSearchClub MCP",
@@ -4319,12 +4318,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.463Z",
-        "latencyMs": 179,
+        "checkedAt": "2026-12-20T02:32:31.387Z",
+        "latencyMs": 380,
         "redirectUrl": "https://wordsearchclub.com/developers/mcp/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.463Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.387Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4335,7 +4334,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "JotOak MCP",
@@ -4352,12 +4351,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.732Z",
-        "latencyMs": 335,
+        "checkedAt": "2026-12-20T02:32:31.251Z",
+        "latencyMs": 219,
         "redirectUrl": "https://jotoak.com/developers/mcp/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.732Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.251Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4368,7 +4367,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Raploom MCP",
@@ -4385,11 +4384,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:47.519Z",
-        "latencyMs": 1056,
+        "checkedAt": "2026-12-20T02:32:32.917Z",
+        "latencyMs": 1666,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.519Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.917Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4400,7 +4399,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Bigger vs Measurements MCP",
@@ -4417,11 +4416,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.697Z",
-        "latencyMs": 152,
+        "checkedAt": "2026-12-20T02:32:31.376Z",
+        "latencyMs": 114,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.697Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.376Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4432,7 +4431,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "FameMetric oEmbed",
@@ -4449,11 +4448,11 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": "TIMEOUT",
-        "checkedAt": "2026-12-13T11:24:08.760Z",
+        "checkedAt": "2026-12-20T02:32:58.840Z",
         "latencyMs": 8001,
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:24:08.760Z",
+      "lastCheckedAt": "2026-12-20T02:32:58.840Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4464,7 +4463,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Nameidea MCP",
@@ -4481,12 +4480,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.990Z",
-        "latencyMs": 258,
+        "checkedAt": "2026-12-20T02:32:31.605Z",
+        "latencyMs": 218,
         "redirectUrl": "https://nameideahub.com/developers/mcp/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.990Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.605Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4497,7 +4496,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Keenable",
@@ -4513,12 +4512,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:46.870Z",
-        "latencyMs": 123,
+        "checkedAt": "2026-12-20T02:32:31.593Z",
+        "latencyMs": 142,
         "redirectUrl": "https://docs.keenable.ai/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:46.870Z",
+      "lastCheckedAt": "2026-12-20T02:32:31.593Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4529,7 +4528,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "MAILALO Public Discovery API",
@@ -4557,11 +4556,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:48.196Z",
-        "latencyMs": 1326,
+        "checkedAt": "2026-12-20T02:32:33.806Z",
+        "latencyMs": 2213,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:48.196Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.806Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9.3,
@@ -4572,7 +4571,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Giky API Model Catalog",
@@ -4597,12 +4596,12 @@
         "status": "degraded",
         "ok": false,
         "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-13T11:23:47.290Z",
-        "latencyMs": 299,
+        "checkedAt": "2026-12-20T02:32:32.061Z",
+        "latencyMs": 456,
         "redirectUrl": "https://gikyapi.com/docs/",
-        "consecutiveFailures": 1
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.290Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.061Z",
       "tokenFootprint": 165,
       "compactedTokens": 58,
       "sandboxScore": 9.3,
@@ -4613,7 +4612,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "GimmeProxy",
@@ -4637,12 +4636,12 @@
         "status": "redirected",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:47.896Z",
-        "latencyMs": 614,
+        "checkedAt": "2026-12-20T02:32:32.331Z",
+        "latencyMs": 270,
         "redirectUrl": "https://gimmeproxy.com/",
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.896Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.331Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9.3,
@@ -4653,7 +4652,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "500Toolbox",
@@ -4674,11 +4673,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:47.413Z",
-        "latencyMs": 122,
+        "checkedAt": "2026-12-20T02:32:32.309Z",
+        "latencyMs": 95,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.413Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.309Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -4689,7 +4688,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "G Maps Crawl Search API",
@@ -4715,12 +4714,12 @@
       "linkHealth": {
         "status": "degraded",
         "ok": false,
-        "httpStatus": "SOFT_404",
-        "checkedAt": "2026-12-13T11:23:47.478Z",
-        "latencyMs": 65,
-        "consecutiveFailures": 1
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-12-20T02:32:36.818Z",
+        "latencyMs": 10,
+        "consecutiveFailures": 2
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.478Z",
+      "lastCheckedAt": "2026-12-20T02:32:36.818Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -4731,7 +4730,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "TronixRent TRON Resource Quotes",
@@ -4748,11 +4747,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:47.839Z",
-        "latencyMs": 361,
+        "checkedAt": "2026-12-20T02:32:32.772Z",
+        "latencyMs": 441,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:47.839Z",
+      "lastCheckedAt": "2026-12-20T02:32:32.772Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4763,7 +4762,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "MARCO Connect public SDK descriptor",
@@ -4780,11 +4779,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:49.561Z",
-        "latencyMs": 2042,
+        "checkedAt": "2026-12-20T02:32:33.279Z",
+        "latencyMs": 756,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:49.561Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.279Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4795,7 +4794,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Onyxcine PDF API",
@@ -4827,11 +4826,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:48.468Z",
-        "latencyMs": 771,
+        "checkedAt": "2026-12-20T02:32:33.371Z",
+        "latencyMs": 599,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:48.468Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.371Z",
       "tokenFootprint": 165,
       "compactedTokens": 58,
       "sandboxScore": 9.2,
@@ -4842,7 +4841,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Lead Scorer MCP",
@@ -4859,11 +4858,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:48.430Z",
-        "latencyMs": 590,
+        "checkedAt": "2026-12-20T02:32:33.448Z",
+        "latencyMs": 580,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:48.430Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.448Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -4874,7 +4873,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "TidalFrame AI Demo API",
@@ -4898,11 +4897,11 @@
         "status": "healthy",
         "ok": true,
         "httpStatus": 200,
-        "checkedAt": "2026-12-13T11:23:48.306Z",
-        "latencyMs": 410,
+        "checkedAt": "2026-12-20T02:32:33.391Z",
+        "latencyMs": 474,
         "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:48.306Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.391Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9.3,
@@ -4913,7 +4912,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Pangolinfo",
@@ -4935,15 +4934,15 @@
       "type": "api",
       "section": "Free & Public APIs",
       "linkHealth": {
-        "status": "degraded",
-        "ok": false,
-        "httpStatus": "PARKED_DOMAIN",
-        "checkedAt": "2026-12-13T11:23:49.203Z",
-        "latencyMs": 1007,
-        "redirectUrl": "https://www.pangolinfo.com/",
-        "consecutiveFailures": 1
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-12-20T02:32:33.027Z",
+        "latencyMs": 81,
+        "redirectUrl": "https://pangolinfo.com/",
+        "consecutiveFailures": 0
       },
-      "lastCheckedAt": "2026-12-13T11:23:49.203Z",
+      "lastCheckedAt": "2026-12-20T02:32:33.027Z",
       "tokenFootprint": 165,
       "compactedTokens": 58,
       "sandboxScore": 9,
@@ -4954,7 +4953,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     },
     {
       "name": "Hydromancer Reservoir",
@@ -4968,6 +4967,15 @@
       "repo": "https://github.com/joshavenue/Hydromancer-MCP",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-12-20T02:32:33.525Z",
+        "latencyMs": 497,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-12-20T02:32:33.525Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -4978,7 +4986,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-14"
+      "lastCommit": "2026-12-20"
     }
   ]
 }
