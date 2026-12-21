@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T18:38:26.026Z",
+  "updatedAt": "2026-12-21T13:49:32.048Z",
   "totalProjects": 31,
-  "totalOpenIssues": 79,
+  "totalOpenIssues": 74,
   "activeProjects": 30,
   "staleProjects": 1,
   "projects": [
@@ -24,10 +24,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 96514,
-      "forks": 12046,
-      "pushedAt": "2026-12-07T18:04:16Z",
-      "lastActivityRelative": "34m ago",
+      "stars": 97352,
+      "forks": 12223,
+      "pushedAt": "2026-12-21T02:51:48Z",
+      "lastActivityRelative": "10h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -52,10 +52,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26401,
-      "forks": 1516,
-      "pushedAt": "2026-12-07T18:36:45Z",
-      "lastActivityRelative": "just now",
+      "stars": 26443,
+      "forks": 1488,
+      "pushedAt": "2026-12-21T06:34:34Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -68,7 +68,7 @@
       "language": "Rust",
       "seeking": "Shell builtins, plugin architecture, cross-platform completions, and bug fixes",
       "description": "A modern shell powered by a structured data pipeline that treats output as typed tables rather than text.",
-      "openGoodFirstIssuesCount": 2,
+      "openGoodFirstIssuesCount": 1,
       "issues": [
         {
           "title": "`uniq-by` should take arguments of type `cell-path` or `closure`",
@@ -81,26 +81,14 @@
             "status:needs-triage"
           ],
           "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Change error message to recommend using the spread operator when passing a list to rm",
-          "url": "https://github.com/nushell/nushell/issues/13755",
-          "createdAt": "2024-09-02T11:47:34Z",
-          "comments": 3,
-          "labels": [
-            "category:enhancement",
-            "good first issue",
-            "status:needs-triage"
-          ],
-          "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41345,
-      "forks": 2385,
-      "pushedAt": "2026-12-07T13:52:23Z",
-      "lastActivityRelative": "4h ago",
+      "stars": 41351,
+      "forks": 2413,
+      "pushedAt": "2026-12-19T21:11:08Z",
+      "lastActivityRelative": "yesterday",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 1,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -111,7 +99,7 @@
       "language": "TypeScript / Go",
       "seeking": "CLI integrations, Kubernetes operator features, SDK clients, and documentation",
       "description": "Open-source secret management platform to sync configuration and secrets across infrastructure, CI/CD, and teams.",
-      "openGoodFirstIssuesCount": 13,
+      "openGoodFirstIssuesCount": 12,
       "issues": [
         {
           "title": "how do you set a longer timeout on infisical login?",
@@ -127,7 +115,7 @@
           "title": "Delete secrets event is not being logged correctly",
           "url": "https://github.com/Infisical/infisical/issues/2752",
           "createdAt": "2024-11-19T00:56:40Z",
-          "comments": 9,
+          "comments": 10,
           "labels": [
             "good first issue"
           ],
@@ -164,9 +152,9 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 32980,
-      "forks": 2871,
-      "pushedAt": "2026-12-07T18:36:28Z",
+      "stars": 34361,
+      "forks": 2776,
+      "pushedAt": "2026-12-21T13:48:16Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0,
@@ -192,10 +180,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16970,
-      "forks": 533,
-      "pushedAt": "2026-12-07T13:08:56Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 17159,
+      "forks": 554,
+      "pushedAt": "2026-12-21T01:26:29Z",
+      "lastActivityRelative": "12h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -220,12 +208,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4679,
-      "forks": 227,
-      "pushedAt": "2026-12-03T12:46:27Z",
-      "lastActivityRelative": "4d ago",
+      "stars": 4696,
+      "forks": 230,
+      "pushedAt": "2026-12-21T08:48:04Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 4,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -248,12 +236,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12635,
-      "forks": 702,
-      "pushedAt": "2026-12-03T10:20:46Z",
-      "lastActivityRelative": "4d ago",
+      "stars": 12652,
+      "forks": 703,
+      "pushedAt": "2026-12-21T13:08:05Z",
+      "lastActivityRelative": "41m ago",
       "staleWarning": false,
-      "daysInactive": 4,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -280,10 +268,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29848,
-      "forks": 1959,
-      "pushedAt": "2026-12-07T05:13:48Z",
-      "lastActivityRelative": "13h ago",
+      "stars": 29975,
+      "forks": 2021,
+      "pushedAt": "2026-12-21T01:03:40Z",
+      "lastActivityRelative": "12h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -308,12 +296,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20535,
-      "forks": 1774,
-      "pushedAt": "2026-12-06T15:11:47Z",
-      "lastActivityRelative": "yesterday",
+      "stars": 20560,
+      "forks": 1777,
+      "pushedAt": "2026-12-15T07:48:41Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -336,13 +324,13 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6824,
+      "stars": 6829,
       "forks": 230,
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 439,
-      "staleReason": "Repository inactive for 439 days (>6 months)",
+      "daysInactive": 452,
+      "staleReason": "Repository inactive for 452 days (>6 months)",
       "maintenanceGrade": "D",
       "busFactorScore": 4.6
     },
@@ -365,10 +353,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6049,
-      "forks": 2625,
-      "pushedAt": "2026-12-07T13:24:26Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 6052,
+      "forks": 2708,
+      "pushedAt": "2026-12-21T13:25:09Z",
+      "lastActivityRelative": "24m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -393,10 +381,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 460030,
-      "forks": 47389,
-      "pushedAt": "2026-12-07T16:18:24Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 460444,
+      "forks": 46914,
+      "pushedAt": "2026-12-21T05:55:05Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -426,7 +414,7 @@
           "title": "Translation for Mongolian",
           "url": "https://github.com/excalidraw/excalidraw/issues/9880",
           "createdAt": "2025-08-18T09:34:05Z",
-          "comments": 6,
+          "comments": 7,
           "labels": [
             "enhancement",
             "help wanted",
@@ -439,7 +427,7 @@
           "title": "Allow to switch into different arrow types when using \"Tab\" switcher when bound to element/s or text",
           "url": "https://github.com/excalidraw/excalidraw/issues/9656",
           "createdAt": "2025-06-15T06:20:15Z",
-          "comments": 12,
+          "comments": 13,
           "labels": [
             "enhancement",
             "good first issue"
@@ -467,10 +455,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 137052,
-      "forks": 16523,
-      "pushedAt": "2026-12-07T17:35:02Z",
-      "lastActivityRelative": "1h ago",
+      "stars": 137769,
+      "forks": 16702,
+      "pushedAt": "2026-12-21T10:54:24Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -495,12 +483,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50643,
-      "forks": 15847,
+      "stars": 50988,
+      "forks": 15974,
       "pushedAt": "2026-11-13T19:35:07Z",
-      "lastActivityRelative": "23d ago",
+      "lastActivityRelative": "1mo ago",
       "staleWarning": false,
-      "daysInactive": 23,
+      "daysInactive": 37,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -523,10 +511,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16025,
-      "forks": 3574,
-      "pushedAt": "2026-12-07T13:10:04Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 16163,
+      "forks": 3641,
+      "pushedAt": "2026-12-21T10:39:17Z",
+      "lastActivityRelative": "3h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -551,9 +539,9 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 61975,
-      "forks": 10334,
-      "pushedAt": "2026-12-07T18:36:40Z",
+      "stars": 62504,
+      "forks": 10523,
+      "pushedAt": "2026-12-21T13:48:23Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0,
@@ -596,10 +584,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 55994,
-      "forks": 12084,
-      "pushedAt": "2026-12-07T18:31:53Z",
-      "lastActivityRelative": "6m ago",
+      "stars": 56070,
+      "forks": 12103,
+      "pushedAt": "2026-12-21T04:05:57Z",
+      "lastActivityRelative": "9h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -681,12 +669,12 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41138,
-      "forks": 10038,
-      "pushedAt": "2026-12-07T16:10:15Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 41736,
+      "forks": 10202,
+      "pushedAt": "2026-12-18T16:03:26Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -709,12 +697,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 80104,
-      "forks": 6446,
-      "pushedAt": "2026-12-07T04:06:47Z",
-      "lastActivityRelative": "14h ago",
+      "stars": 80734,
+      "forks": 6523,
+      "pushedAt": "2026-12-11T08:25:22Z",
+      "lastActivityRelative": "10d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 10,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -737,10 +725,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 82573,
-      "forks": 6169,
-      "pushedAt": "2026-12-07T18:22:32Z",
-      "lastActivityRelative": "15m ago",
+      "stars": 83159,
+      "forks": 6127,
+      "pushedAt": "2026-12-21T11:42:12Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -765,12 +753,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25258,
-      "forks": 3423,
-      "pushedAt": "2026-12-06T01:47:08Z",
-      "lastActivityRelative": "yesterday",
+      "stars": 25337,
+      "forks": 3448,
+      "pushedAt": "2026-12-17T06:26:53Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -812,7 +800,7 @@
           "title": "Provider request: Xiaomi",
           "url": "https://github.com/the-momentum/open-wearables/issues/333",
           "createdAt": "2026-01-19T14:11:27Z",
-          "comments": 0,
+          "comments": 1,
           "labels": [
             "good first issue",
             "help wanted",
@@ -842,10 +830,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 2863,
-      "forks": 561,
-      "pushedAt": "2026-12-07T13:32:45Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 2923,
+      "forks": 568,
+      "pushedAt": "2026-12-21T13:40:34Z",
+      "lastActivityRelative": "8m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -858,30 +846,31 @@
       "language": "TypeScript",
       "seeking": "5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs",
       "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",
-      "openGoodFirstIssuesCount": 9,
+      "openGoodFirstIssuesCount": 8,
       "issues": [
+        {
+          "title": "[Directory] Submit your MCP Server (No-Code Issue or 5-Line JSON PR)",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/99",
+          "createdAt": "2026-12-09T18:36:27Z",
+          "comments": 1,
+          "labels": [
+            "documentation",
+            "enhancement",
+            "good first issue",
+            "help wanted"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
         {
           "title": "Render category intro and FAQ blurbs when category filters are active on mcp.ritualdev.in",
           "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/55",
           "createdAt": "2026-12-04T10:18:09Z",
-          "comments": 0,
+          "comments": 1,
           "labels": [
             "documentation",
             "good first issue",
             "help wanted",
             "frontend"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Add Python SDK category & min_trust filter helpers with unittest coverage",
-          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/54",
-          "createdAt": "2026-12-04T10:18:07Z",
-          "comments": 0,
-          "labels": [
-            "enhancement",
-            "good first issue",
-            "help wanted"
           ],
           "difficulty": "Beginner Friendly"
         },
@@ -911,23 +900,23 @@
           "difficulty": "Beginner Friendly"
         },
         {
-          "title": "Add --category and --min-trust filter flags to mcpshelf search CLI",
-          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/51",
-          "createdAt": "2026-12-04T10:18:00Z",
+          "title": "Add ARIA landmark and heading-hierarchy accessibility tests for server detail pages",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/50",
+          "createdAt": "2026-12-04T10:17:58Z",
           "comments": 0,
           "labels": [
-            "enhancement",
+            "accessibility",
             "good first issue",
             "help wanted",
-            "cli"
+            "ui/ux"
           ],
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 1,
-      "forks": 1,
-      "pushedAt": "2026-12-07T11:20:46Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 2,
+      "forks": 12,
+      "pushedAt": "2026-12-21T08:30:55Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -940,19 +929,8 @@
       "language": "TypeScript",
       "seeking": "New DLP secret signatures, framework hook examples, sandbox profiles, and test cases",
       "description": "Enterprise runtime security firewall, zero-leak secret redactor, and OS kernel sandbox for autonomous AI agents and MCP servers.",
-      "openGoodFirstIssuesCount": 5,
+      "openGoodFirstIssuesCount": 2,
       "issues": [
-        {
-          "title": "Add .npmrc, ~/.kube/config, and Terraform .tfstate read protection tests",
-          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/77",
-          "createdAt": "2026-11-18T05:16:56Z",
-          "comments": 1,
-          "labels": [
-            "good first issue",
-            "security"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
         {
           "title": "Add Fish and Zsh interactive shell hook installer to agentshield hook",
           "url": "https://github.com/RitualDev-Lab/AgentShield/issues/76",
@@ -960,17 +938,6 @@
           "comments": 1,
           "labels": [
             "enhancement",
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Add Aider and OpenHands integration starter examples under examples/",
-          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/75",
-          "createdAt": "2026-11-18T05:16:53Z",
-          "comments": 1,
-          "labels": [
-            "documentation",
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
@@ -985,23 +952,12 @@
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Add linear-time secret detectors for Cloudflare API tokens, Vercel tokens, and Supabase service_role keys",
-          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/73",
-          "createdAt": "2026-11-18T05:16:50Z",
-          "comments": 1,
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
         }
       ],
       "stars": 6,
-      "forks": 5,
-      "pushedAt": "2026-12-07T10:13:48Z",
-      "lastActivityRelative": "8h ago",
+      "forks": 6,
+      "pushedAt": "2026-12-21T06:40:51Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1014,19 +970,8 @@
       "language": "TypeScript",
       "seeking": "PostgreSQL/MySQL query pattern fixtures, ORM dialect tests, and ChatOps templates",
       "description": "Wire-protocol database guardrail proxy preventing destructive SQL drops, PII leaks, and unindexed full-table scans from AI agents.",
-      "openGoodFirstIssuesCount": 5,
+      "openGoodFirstIssuesCount": 3,
       "issues": [
-        {
-          "title": "Add ready-to-import Grafana dashboard JSON for DBShield Prometheus metrics",
-          "url": "https://github.com/RitualDev-Lab/DBShield/issues/70",
-          "createdAt": "2026-11-18T05:17:04Z",
-          "comments": 0,
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
         {
           "title": "Block PostgreSQL COPY ... TO/FROM PROGRAM and pg_read_file() RCE vectors in STRICT tier",
           "url": "https://github.com/RitualDev-Lab/DBShield/issues/69",
@@ -1035,17 +980,6 @@
           "labels": [
             "good first issue",
             "security"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Add Drizzle ORM and Prisma integration examples demonstrating Extended Query DROP/DELETE blocking",
-          "url": "https://github.com/RitualDev-Lab/DBShield/issues/68",
-          "createdAt": "2026-11-18T05:17:02Z",
-          "comments": 0,
-          "labels": [
-            "documentation",
-            "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         },
@@ -1073,8 +1007,8 @@
         }
       ],
       "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-07T11:12:37Z",
+      "forks": 1,
+      "pushedAt": "2026-12-21T06:40:26Z",
       "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
@@ -1094,7 +1028,7 @@
           "title": "Add Prometheus /metrics Grafana starter dashboard for token savings and Redis failover events",
           "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/28",
           "createdAt": "2026-11-18T05:17:23Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "documentation",
             "good first issue"
@@ -1105,7 +1039,7 @@
           "title": "Add --dry-run inspection mode to skillprism init showing MCP config diff before writing",
           "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/27",
           "createdAt": "2026-11-18T05:17:21Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "enhancement",
             "good first issue"
@@ -1116,7 +1050,7 @@
           "title": "Extend benchmarks/token-compaction.ts with 500-tool and 1,000-tool MCP catalog stress scenarios",
           "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/26",
           "createdAt": "2026-11-18T05:17:20Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "enhancement",
             "good first issue"
@@ -1127,7 +1061,7 @@
           "title": "Add Zed Editor and Windsurf MCP proxy configuration docs and auto-config helper",
           "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/25",
           "createdAt": "2026-11-18T05:17:18Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "documentation",
             "good first issue"
@@ -1138,7 +1072,7 @@
           "title": "Add custom prompt-injection rule pack loader for src/prompt-guard.ts",
           "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/24",
           "createdAt": "2026-11-18T05:17:17Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "enhancement",
             "good first issue"
@@ -1148,8 +1082,8 @@
       ],
       "stars": 3,
       "forks": 3,
-      "pushedAt": "2026-12-07T06:37:28Z",
-      "lastActivityRelative": "12h ago",
+      "pushedAt": "2026-12-21T06:40:20Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1211,10 +1145,10 @@
       ],
       "stars": 2,
       "forks": 1,
-      "pushedAt": "2026-12-06T08:16:32Z",
-      "lastActivityRelative": "yesterday",
+      "pushedAt": "2026-12-14T10:19:35Z",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1285,10 +1219,10 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-06T08:16:35Z",
-      "lastActivityRelative": "yesterday",
+      "pushedAt": "2026-12-21T06:49:17Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1316,7 +1250,7 @@
           "title": "Add OpenAPI 3.1 webhook and nullable union type conversion tests in from-openapi",
           "url": "https://github.com/RitualDev-Lab/mcp-builder-kit/issues/20",
           "createdAt": "2026-11-18T05:17:30Z",
-          "comments": 1,
+          "comments": 2,
           "labels": [
             "enhancement",
             "good first issue"
@@ -1348,8 +1282,8 @@
       ],
       "stars": 3,
       "forks": 5,
-      "pushedAt": "2026-12-07T10:02:31Z",
-      "lastActivityRelative": "8h ago",
+      "pushedAt": "2026-12-21T06:40:11Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1362,8 +1296,20 @@
       "language": "TypeScript",
       "seeking": "Shell completion scripts, poly doctor JSON tests, outdated formatting, and MCP examples",
       "description": "Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go.",
-      "openGoodFirstIssuesCount": 1,
+      "openGoodFirstIssuesCount": 2,
       "issues": [
+        {
+          "title": "good first issue: Add --json Zod schema validation & docs for poly firewall and sandbox commands",
+          "url": "https://github.com/RitualDev-Lab/poly/issues/34",
+          "createdAt": "2026-12-08T13:19:44Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "hacktoberfest"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
         {
           "title": "good first issue: Add Fish shell completion script in src/completion",
           "url": "https://github.com/RitualDev-Lab/poly/issues/10",
@@ -1375,10 +1321,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 3,
-      "forks": 3,
-      "pushedAt": "2026-12-07T14:00:08Z",
-      "lastActivityRelative": "4h ago",
+      "stars": 6,
+      "forks": 4,
+      "pushedAt": "2026-12-21T06:50:20Z",
+      "lastActivityRelative": "6h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1441,7 +1387,7 @@
           "title": "[Submissions] Propose an open-source AI agent security tool, benchmark, or paper",
           "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/13",
           "createdAt": "2026-11-18T05:18:08Z",
-          "comments": 0,
+          "comments": 1,
           "labels": [
             "good first issue",
             "help wanted"
@@ -1450,11 +1396,11 @@
         }
       ],
       "stars": 0,
-      "forks": 4,
-      "pushedAt": "2026-12-07T17:55:58Z",
-      "lastActivityRelative": "42m ago",
+      "forks": 7,
+      "pushedAt": "2026-12-15T20:58:52Z",
+      "lastActivityRelative": "5d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 5,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     }
