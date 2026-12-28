@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:49:32.048Z",
+  "updatedAt": "2026-12-28T15:07:26.417Z",
   "totalProjects": 31,
   "totalOpenIssues": 74,
   "activeProjects": 30,
@@ -24,10 +24,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 97352,
-      "forks": 12223,
-      "pushedAt": "2026-12-21T02:51:48Z",
-      "lastActivityRelative": "10h ago",
+      "stars": 97745,
+      "forks": 12275,
+      "pushedAt": "2026-12-27T15:57:30Z",
+      "lastActivityRelative": "23h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -52,10 +52,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26443,
-      "forks": 1488,
-      "pushedAt": "2026-12-21T06:34:34Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 26597,
+      "forks": 1440,
+      "pushedAt": "2026-12-28T14:02:15Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -71,24 +71,21 @@
       "openGoodFirstIssuesCount": 1,
       "issues": [
         {
-          "title": "`uniq-by` should take arguments of type `cell-path` or `closure`",
-          "url": "https://github.com/nushell/nushell/issues/14278",
-          "createdAt": "2024-11-07T07:25:58Z",
-          "comments": 3,
+          "title": "Explore open issues & help wanted in Nushell",
+          "url": "https://github.com/nushell/nushell/labels/good%20first%20issue",
           "labels": [
-            "category:enhancement",
             "good first issue",
-            "status:needs-triage"
+            "help wanted"
           ],
-          "difficulty": "Beginner Friendly"
+          "difficulty": "Starter Task"
         }
       ],
-      "stars": 41351,
-      "forks": 2413,
-      "pushedAt": "2026-12-19T21:11:08Z",
-      "lastActivityRelative": "yesterday",
+      "stars": 41464,
+      "forks": 2424,
+      "pushedAt": "2026-12-28T14:58:44Z",
+      "lastActivityRelative": "8m ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -152,10 +149,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 34361,
-      "forks": 2776,
-      "pushedAt": "2026-12-21T13:48:16Z",
-      "lastActivityRelative": "just now",
+      "stars": 34543,
+      "forks": 2777,
+      "pushedAt": "2026-12-28T14:46:49Z",
+      "lastActivityRelative": "20m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -180,10 +177,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 17159,
-      "forks": 554,
-      "pushedAt": "2026-12-21T01:26:29Z",
-      "lastActivityRelative": "12h ago",
+      "stars": 17255,
+      "forks": 567,
+      "pushedAt": "2026-12-28T09:04:27Z",
+      "lastActivityRelative": "6h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -208,12 +205,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4696,
-      "forks": 230,
-      "pushedAt": "2026-12-21T08:48:04Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 4701,
+      "forks": 232,
+      "pushedAt": "2026-12-22T04:31:16Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -236,12 +233,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12652,
-      "forks": 703,
-      "pushedAt": "2026-12-21T13:08:05Z",
-      "lastActivityRelative": "41m ago",
+      "stars": 12660,
+      "forks": 701,
+      "pushedAt": "2026-12-21T14:18:50Z",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -268,10 +265,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29975,
-      "forks": 2021,
-      "pushedAt": "2026-12-21T01:03:40Z",
-      "lastActivityRelative": "12h ago",
+      "stars": 30131,
+      "forks": 2057,
+      "pushedAt": "2026-12-28T05:11:57Z",
+      "lastActivityRelative": "9h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -296,12 +293,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20560,
-      "forks": 1777,
+      "stars": 20570,
+      "forks": 1779,
       "pushedAt": "2026-12-15T07:48:41Z",
-      "lastActivityRelative": "6d ago",
+      "lastActivityRelative": "13d ago",
       "staleWarning": false,
-      "daysInactive": 6,
+      "daysInactive": 13,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -324,13 +321,13 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6829,
-      "forks": 230,
+      "stars": 6832,
+      "forks": 231,
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 452,
-      "staleReason": "Repository inactive for 452 days (>6 months)",
+      "daysInactive": 460,
+      "staleReason": "Repository inactive for 460 days (>6 months)",
       "maintenanceGrade": "D",
       "busFactorScore": 4.6
     },
@@ -354,9 +351,9 @@
         }
       ],
       "stars": 6052,
-      "forks": 2708,
-      "pushedAt": "2026-12-21T13:25:09Z",
-      "lastActivityRelative": "24m ago",
+      "forks": 2797,
+      "pushedAt": "2026-12-28T13:24:48Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -381,12 +378,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 460444,
-      "forks": 46914,
-      "pushedAt": "2026-12-21T05:55:05Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 460665,
+      "forks": 46898,
+      "pushedAt": "2026-12-26T00:43:12Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -438,7 +435,7 @@
           "title": "canvas search results unstable",
           "url": "https://github.com/excalidraw/excalidraw/issues/9503",
           "createdAt": "2025-05-10T10:59:42Z",
-          "comments": 13,
+          "comments": 14,
           "labels": [
             "good first issue"
           ],
@@ -448,17 +445,17 @@
           "title": "Refactor point types ` { x, y }` to the proper unified point type in `@excalidraw/math`",
           "url": "https://github.com/excalidraw/excalidraw/issues/9297",
           "createdAt": "2025-03-24T14:10:41Z",
-          "comments": 19,
+          "comments": 22,
           "labels": [
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 137769,
-      "forks": 16702,
-      "pushedAt": "2026-12-21T10:54:24Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 138242,
+      "forks": 16793,
+      "pushedAt": "2026-12-28T10:51:00Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -483,12 +480,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50988,
-      "forks": 15974,
-      "pushedAt": "2026-11-13T19:35:07Z",
-      "lastActivityRelative": "1mo ago",
+      "stars": 51155,
+      "forks": 16038,
+      "pushedAt": "2026-12-25T12:21:41Z",
+      "lastActivityRelative": "3d ago",
       "staleWarning": false,
-      "daysInactive": 37,
+      "daysInactive": 3,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -511,12 +508,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16163,
-      "forks": 3641,
-      "pushedAt": "2026-12-21T10:39:17Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 16212,
+      "forks": 3658,
+      "pushedAt": "2026-12-24T14:36:43Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -539,10 +536,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 62504,
-      "forks": 10523,
-      "pushedAt": "2026-12-21T13:48:23Z",
-      "lastActivityRelative": "just now",
+      "stars": 62868,
+      "forks": 10604,
+      "pushedAt": "2026-12-28T15:02:23Z",
+      "lastActivityRelative": "4m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -584,9 +581,9 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 56070,
-      "forks": 12103,
-      "pushedAt": "2026-12-21T04:05:57Z",
+      "stars": 56107,
+      "forks": 12097,
+      "pushedAt": "2026-12-28T05:11:21Z",
       "lastActivityRelative": "9h ago",
       "staleWarning": false,
       "daysInactive": 0,
@@ -620,7 +617,7 @@
           "title": "Feature Request to add chatwoot directly install in plesk apps",
           "url": "https://github.com/chatwoot/chatwoot/issues/6911",
           "createdAt": "2023-04-17T01:21:21Z",
-          "comments": 7,
+          "comments": 8,
           "labels": [
             "Good first issue",
             "feature-request",
@@ -669,9 +666,9 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41736,
-      "forks": 10202,
-      "pushedAt": "2026-12-18T16:03:26Z",
+      "stars": 42045,
+      "forks": 10271,
+      "pushedAt": "2026-12-25T15:27:06Z",
       "lastActivityRelative": "2d ago",
       "staleWarning": false,
       "daysInactive": 2,
@@ -697,12 +694,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 80734,
-      "forks": 6523,
-      "pushedAt": "2026-12-11T08:25:22Z",
-      "lastActivityRelative": "10d ago",
+      "stars": 81017,
+      "forks": 6548,
+      "pushedAt": "2026-12-23T00:41:54Z",
+      "lastActivityRelative": "5d ago",
       "staleWarning": false,
-      "daysInactive": 10,
+      "daysInactive": 5,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -725,10 +722,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 83159,
-      "forks": 6127,
-      "pushedAt": "2026-12-21T11:42:12Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 83403,
+      "forks": 6042,
+      "pushedAt": "2026-12-28T10:59:46Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -753,12 +750,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25337,
+      "stars": 25361,
       "forks": 3448,
-      "pushedAt": "2026-12-17T06:26:53Z",
-      "lastActivityRelative": "4d ago",
+      "pushedAt": "2026-12-26T06:46:31Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 4,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -788,7 +785,7 @@
           "title": "N+1 query in sync_vendor_data - batch data_source lookups and event_record inserts",
           "url": "https://github.com/the-momentum/open-wearables/issues/492",
           "createdAt": "2026-02-19T13:22:43Z",
-          "comments": 3,
+          "comments": 4,
           "labels": [
             "good first issue",
             "backend",
@@ -830,10 +827,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 2923,
-      "forks": 568,
-      "pushedAt": "2026-12-21T13:40:34Z",
-      "lastActivityRelative": "8m ago",
+      "stars": 2953,
+      "forks": 580,
+      "pushedAt": "2026-12-28T14:12:05Z",
+      "lastActivityRelative": "55m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -914,9 +911,9 @@
         }
       ],
       "stars": 2,
-      "forks": 12,
-      "pushedAt": "2026-12-21T08:30:55Z",
-      "lastActivityRelative": "5h ago",
+      "forks": 15,
+      "pushedAt": "2026-12-28T10:27:36Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -955,9 +952,9 @@
         }
       ],
       "stars": 6,
-      "forks": 6,
-      "pushedAt": "2026-12-21T06:40:51Z",
-      "lastActivityRelative": "7h ago",
+      "forks": 5,
+      "pushedAt": "2026-12-28T06:41:27Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1008,8 +1005,8 @@
       ],
       "stars": 1,
       "forks": 1,
-      "pushedAt": "2026-12-21T06:40:26Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-28T06:40:34Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1082,10 +1079,10 @@
       ],
       "stars": 3,
       "forks": 3,
-      "pushedAt": "2026-12-21T06:40:20Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-24T05:36:26Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1145,10 +1142,10 @@
       ],
       "stars": 2,
       "forks": 1,
-      "pushedAt": "2026-12-14T10:19:35Z",
-      "lastActivityRelative": "7d ago",
+      "pushedAt": "2026-12-24T02:49:12Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 7,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1220,9 +1217,9 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-21T06:49:17Z",
-      "lastActivityRelative": "7h ago",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1282,10 +1279,10 @@
       ],
       "stars": 3,
       "forks": 5,
-      "pushedAt": "2026-12-21T06:40:11Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-24T03:43:55Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1323,8 +1320,8 @@
       ],
       "stars": 6,
       "forks": 4,
-      "pushedAt": "2026-12-21T06:50:20Z",
-      "lastActivityRelative": "6h ago",
+      "pushedAt": "2026-12-28T06:48:13Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1396,11 +1393,11 @@
         }
       ],
       "stars": 0,
-      "forks": 7,
-      "pushedAt": "2026-12-15T20:58:52Z",
-      "lastActivityRelative": "5d ago",
+      "forks": 9,
+      "pushedAt": "2026-12-21T17:55:30Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 5,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     }
